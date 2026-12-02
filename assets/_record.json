@@ -2131,7 +2131,8 @@
       "bsc/bep20/decentralized_usd_0x392004bee213f1ff580c867359c246924f21e6ad",
       "avalanche_c_chain/erc20/usdd",
       "arbitrum/erc20/decentralized_usd",
-      "bittorrent/erc20/decentralized_usd_bsc_0x392004bee213f1ff580c867359c246924f21e6ad"
+      "bittorrent/erc20/decentralized_usd_bsc_0x392004bee213f1ff580c867359c246924f21e6ad",
+      "tron/trc20/txdk8mbtrbxeyumns83cfkpayyt8xwv9hz"
     ]
   },
   "USDE": {
@@ -2332,7 +2333,8 @@
       "solana/spl/wrapped_bitcoin_5xzw2lktyrfvfiskj78ampackrjpcycif1whuspduvqq",
       "avalanche_c_chain/erc20/wrapped_bitcoin_0x0555e30da8f98308edb960aa94c0db47230d2b9c",
       "pulsechain/erc20/wrapped_btc_0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
-      "unichain/erc20/wrapped_bitcoin_0x0555e30da8f98308edb960aa94c0db47230d2b9c"
+      "unichain/erc20/wrapped_bitcoin_0x0555e30da8f98308edb960aa94c0db47230d2b9c",
+      "tron/trc20/wrapped_btc_tyhwwkpw43enfwbtgpzlhn3882f2au7smi"
     ]
   },
   "WETH": {

@@ -3386,6 +3386,12 @@
   "tron/trc20/tupmherzl2fhh4svnulabnkloks4gjc1f4": {
     "icon": "TUSD.png"
   },
+  "tron/trc20/txdk8mbtrbxeyumns83cfkpayyt8xwv9hz": {
+    "icon": "USDD.png"
+  },
+  "tron/trc20/wrapped_btc_tyhwwkpw43enfwbtgpzlhn3882f2au7smi": {
+    "icon": "WBTC.png"
+  },
   "unichain": {
     "icon": "UNICHAIN.png"
   },
