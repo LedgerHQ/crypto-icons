@@ -16,17 +16,17 @@ importers:
         specifier: ^9.39.0
         version: 9.39.5
       '@ledgerhq/lumen-design-core':
-        specifier: ^0.1.34
-        version: 0.1.34
+        specifier: ^0.1.39
+        version: 0.1.39
       '@ledgerhq/lumen-lint-plugin':
-        specifier: 0.1.2
-        version: 0.1.2(@ledgerhq/lumen-design-core@0.1.34)(@typescript-eslint/parser@8.72.1(eslint@9.39.5(jiti@2.7.0))(typescript@5.9.3))(eslint@9.39.5(jiti@2.7.0))(tailwindcss@4.1.18)(typescript@5.9.3)
+        specifier: 0.1.8
+        version: 0.1.8(@typescript-eslint/parser@8.72.1(eslint@9.39.5(jiti@2.7.0))(typescript@5.9.3))(eslint@9.39.5(jiti@2.7.0))(tailwindcss@4.1.18)(typescript@5.9.3)
       '@ledgerhq/lumen-ui-react':
-        specifier: ^0.1.66
-        version: 0.1.66(@base-ui/react@1.4.1(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@ledgerhq/lumen-design-core@0.1.34)(@radix-ui/react-dialog@1.1.15(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@radix-ui/react-slot@1.2.4(@types/react@18.3.28)(react@18.3.1))(@radix-ui/react-tooltip@1.2.8(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tanstack/react-table@8.21.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(class-variance-authority@0.7.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        specifier: ^0.1.79
+        version: 0.1.79(@base-ui/react@1.4.1(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@ledgerhq/lumen-design-core@0.1.39)(@radix-ui/react-dialog@1.1.15(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@radix-ui/react-slot@1.2.4(@types/react@18.3.28)(react@18.3.1))(@radix-ui/react-tooltip@1.2.8(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tanstack/react-table@8.21.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(class-variance-authority@0.7.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@ledgerhq/lumen-ui-rnative':
-        specifier: ^0.1.69
-        version: 0.1.69(jimvvxic47asvjigkzcpw4zrvy)
+        specifier: ^0.1.80
+        version: 0.1.80(ftz37765tlrqwhdum5l7iuhpce)
       '@ledgerhq/wallet-api-client':
         specifier: ^1.5.9
         version: 1.14.0(@ton/crypto@3.3.0)
@@ -96,6 +96,9 @@ importers:
       eslint-plugin-react-hooks:
         specifier: ^5.2.0
         version: 5.2.0(eslint@9.39.5(jiti@2.7.0))
+      expo-clipboard:
+        specifier: ~57.0.2
+        version: 57.0.2(expo@55.0.23(@babel/core@7.29.0)(@expo/dom-webview@55.0.6)(react-dom@18.3.1(react@18.3.1))(react-native-worklets@0.8.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1)(typescript@5.9.3))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1)
       jest:
         specifier: ^29.7.0
         version: 29.7.0(@types/node@25.7.0)
@@ -1477,14 +1480,13 @@ packages:
   '@ledgerhq/logs@6.17.0':
     resolution: {integrity: sha512-yra33g5q/AU7+PwAws+GaVpQGUuxnDREjVBnviJjcaJLVKuLzI4pnj8Bd3nY3fypM5k1yZEYKEXfUuGFUjP2+w==}
 
-  '@ledgerhq/lumen-design-core@0.1.34':
-    resolution: {integrity: sha512-9a5/0u9YMX/X62yxrgTthoPDdd5eKrF5QKYaDyLrn4LTJF/8kdU7hXB7W9F+aW+d0rDJyrSpWIa+JcKfrrvLbw==}
+  '@ledgerhq/lumen-design-core@0.1.39':
+    resolution: {integrity: sha512-fWYMp2NlfP5h53K4ESrhQSMpOywZOTBp6UwikGsE8vkRxXT8NIlpiGgPDS9E6UujUi2ys7aoGFqEqWhG2587Sw==}
 
-  '@ledgerhq/lumen-lint-plugin@0.1.2':
-    resolution: {integrity: sha512-A3UtN2biUyRdvFNMVEqbA0iZwfQrEhxcAU3jnyUxZFTmZOVGbLLZJZSi+b1LkUtZM6gEPCV2akfOyxjyY3yvBg==}
+  '@ledgerhq/lumen-lint-plugin@0.1.8':
+    resolution: {integrity: sha512-qDVL0U8S7dbTPbyeIXRq3hoMtA9wdWmCuCC0XyB9PiCvTkao+VqWU3xwNLpLetCSDKVOwArv/W32g1fZzzBeOg==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
     peerDependencies:
-      '@ledgerhq/lumen-design-core': 0.1.34
       eslint: ^9.30.0 || ^10.0.0
       oxlint: ^1.82.0
       tailwindcss: ^4.1.17
@@ -1496,11 +1498,11 @@ packages:
       tailwindcss:
         optional: true
 
-  '@ledgerhq/lumen-ui-react@0.1.66':
-    resolution: {integrity: sha512-ZpFCj92QCsX+HoiuGpHvYg5PokRs5jEFGMv+djresUps0ABkJQqs7Z/tuQN7PRa/Glr+WE1BPzteGP1lG6NOMw==}
+  '@ledgerhq/lumen-ui-react@0.1.79':
+    resolution: {integrity: sha512-xcwfBmA+Rzkl7Df1/M3p5qD00fGZFk97sYn70hyjqSyxjrEmm9kLL0ujQhNe9vM+PjkVNWoN6DWiMcfz9TCiMg==}
     peerDependencies:
       '@base-ui/react': ^1.3.0
-      '@ledgerhq/lumen-design-core': 0.1.34
+      '@ledgerhq/lumen-design-core': 0.1.39
       '@radix-ui/react-dialog': ^1.1.15
       '@radix-ui/react-slot': ^1.2.3
       '@radix-ui/react-tooltip': ^1.2.8
@@ -1509,30 +1511,34 @@ packages:
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
 
-  '@ledgerhq/lumen-ui-rnative@0.1.69':
-    resolution: {integrity: sha512-PqOOFcZ0vecw3KwLoVTPhsIYueoK3i38XhyTeejOvwVbcrxSoOuTB6LkqYPLp7cE4GoMc1AgLJh+oveod1ppVA==}
+  '@ledgerhq/lumen-ui-rnative@0.1.80':
+    resolution: {integrity: sha512-sRyjaQrOfCz3VTVqxZvW0+op7FOjCm8/Jf8QyU09p0ULERYphx+Axyp6gXk+s9Nzz4sHLf3TP4T4kmgcb0dKaQ==}
     peerDependencies:
       '@gorhom/bottom-sheet': ^5.0.0
-      '@ledgerhq/lumen-design-core': 0.1.34
+      '@ledgerhq/lumen-design-core': 0.1.39
       '@sbaiahmed1/react-native-blur': ^4.5.5
       '@types/react': ^19.0.0
       expo: '>=54.0.0'
-      expo-haptics: ~15.0.8
+      expo-clipboard: ~8.0.8 || ^55.0.0 || ^56.0.0 || ^57.0.0
+      expo-haptics: ~15.0.8 || ^55.0.0 || ^56.0.0 || ^57.0.0
+      lottie-react-native: ^7.0.0
       react: ^19.0.0
-      react-native: ~0.81.6
+      react-native: '>=0.81.6 <0.87'
       react-native-gesture-handler: '>=2.0.0'
-      react-native-reanimated: ^4.1.0
+      react-native-reanimated: ^4.3.0
       react-native-safe-area-context: ^4.0.0 || ^5.0.0
       react-native-svg: ^15.0.0
-      react-native-worklets: '>=0.5.0'
+      react-native-worklets: '>=0.8.0 <0.11'
     peerDependenciesMeta:
+      lottie-react-native:
+        optional: true
       react-native-gesture-handler:
         optional: true
       react-native-worklets:
         optional: true
 
-  '@ledgerhq/lumen-utils-shared@0.1.17':
-    resolution: {integrity: sha512-xnCRl24ifpfgxjHHLSXLVTbiKS2nXe18WjD87YdZc1uealyVAcoOYNSkgtAlnLzkF2DTPiuZc2oPawcDDcVq9A==}
+  '@ledgerhq/lumen-utils-shared@0.1.22':
+    resolution: {integrity: sha512-w8359/20ggooErCmkvYuiQVeA4OF0MiH2XodDeajbc06Y/I+6kzUK6nZ6/jElyKsTpaZVyy+Nm00JquHpnmBHQ==}
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
 
@@ -4535,6 +4541,13 @@ packages:
       react: '*'
       react-native: '*'
 
+  expo-clipboard@57.0.2:
+    resolution: {integrity: sha512-VB4Au8X/RbvJKUtJk+87vdtveWSNEa5RzY3ooeO6VNF7Rd49RbQXZOu3/TfEW9p7mU8TCfyTvjyCiAUwSoSJ4w==}
+    peerDependencies:
+      expo: '*'
+      react: '*'
+      react-native: '*'
+
   expo-constants@55.0.16:
     resolution: {integrity: sha512-Z15/No94UHoogD+pulxjudGAeOHTEIWZgb/vnX48Wx5D+apWTeCbnKxQZZtGQlosvduYL5kaic2/W8U+NHfBQQ==}
     peerDependencies:
@@ -4877,6 +4890,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
@@ -9559,16 +9573,15 @@ snapshots:
 
   '@ledgerhq/logs@6.17.0': {}
 
-  '@ledgerhq/lumen-design-core@0.1.34':
+  '@ledgerhq/lumen-design-core@0.1.39':
     dependencies:
       clsx: 2.1.1
       tailwind-merge: 3.7.0
       tailwindcss: 4.1.18
       tslib: 2.8.1
 
-  '@ledgerhq/lumen-lint-plugin@0.1.2(@ledgerhq/lumen-design-core@0.1.34)(@typescript-eslint/parser@8.72.1(eslint@9.39.5(jiti@2.7.0))(typescript@5.9.3))(eslint@9.39.5(jiti@2.7.0))(tailwindcss@4.1.18)(typescript@5.9.3)':
+  '@ledgerhq/lumen-lint-plugin@0.1.8(@typescript-eslint/parser@8.72.1(eslint@9.39.5(jiti@2.7.0))(typescript@5.9.3))(eslint@9.39.5(jiti@2.7.0))(tailwindcss@4.1.18)(typescript@5.9.3)':
     dependencies:
-      '@ledgerhq/lumen-design-core': 0.1.34
       '@shadcn/lint': 0.2.3(@typescript-eslint/parser@8.72.1(eslint@9.39.5(jiti@2.7.0))(typescript@5.9.3))(eslint@9.39.5(jiti@2.7.0))
       eslint-plugin-better-tailwindcss: 4.10.0(eslint@9.39.5(jiti@2.7.0))(tailwindcss@4.1.18)(typescript@5.9.3)
     optionalDependencies:
@@ -9579,11 +9592,11 @@ snapshots:
       - '@typescript-eslint/parser'
       - typescript
 
-  '@ledgerhq/lumen-ui-react@0.1.66(@base-ui/react@1.4.1(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@ledgerhq/lumen-design-core@0.1.34)(@radix-ui/react-dialog@1.1.15(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@radix-ui/react-slot@1.2.4(@types/react@18.3.28)(react@18.3.1))(@radix-ui/react-tooltip@1.2.8(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tanstack/react-table@8.21.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(class-variance-authority@0.7.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@ledgerhq/lumen-ui-react@0.1.79(@base-ui/react@1.4.1(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@ledgerhq/lumen-design-core@0.1.39)(@radix-ui/react-dialog@1.1.15(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@radix-ui/react-slot@1.2.4(@types/react@18.3.28)(react@18.3.1))(@radix-ui/react-tooltip@1.2.8(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tanstack/react-table@8.21.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(class-variance-authority@0.7.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@base-ui/react': 1.4.1(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@ledgerhq/lumen-design-core': 0.1.34
-      '@ledgerhq/lumen-utils-shared': 0.1.17(react@18.3.1)
+      '@ledgerhq/lumen-design-core': 0.1.39
+      '@ledgerhq/lumen-utils-shared': 0.1.22(react@18.3.1)
       '@radix-ui/react-dialog': 1.1.15(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@radix-ui/react-slot': 1.2.4(@types/react@18.3.28)(react@18.3.1)
       '@radix-ui/react-tooltip': 1.2.8(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -9596,11 +9609,11 @@ snapshots:
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
 
-  '@ledgerhq/lumen-ui-rnative@0.1.69(jimvvxic47asvjigkzcpw4zrvy)':
+  '@ledgerhq/lumen-ui-rnative@0.1.80(ftz37765tlrqwhdum5l7iuhpce)':
     dependencies:
       '@gorhom/bottom-sheet': 5.2.14(@types/react@18.3.28)(react-native-gesture-handler@2.31.2(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1))(react-native-reanimated@4.3.1(react-native-worklets@0.8.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1)
-      '@ledgerhq/lumen-design-core': 0.1.34
-      '@ledgerhq/lumen-utils-shared': 0.1.17(react@18.3.1)
+      '@ledgerhq/lumen-design-core': 0.1.39
+      '@ledgerhq/lumen-utils-shared': 0.1.22(react@18.3.1)
       '@sbaiahmed1/react-native-blur': 4.6.2(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1)
       '@types/d3-scale': 4.0.9
       '@types/d3-shape': 3.2.0
@@ -9608,6 +9621,7 @@ snapshots:
       d3-scale: 4.0.2
       d3-shape: 3.2.0
       expo: 55.0.23(@babel/core@7.29.0)(@expo/dom-webview@55.0.6)(react-dom@18.3.1(react@18.3.1))(react-native-worklets@0.8.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1)(typescript@5.9.3)
+      expo-clipboard: 57.0.2(expo@55.0.23(@babel/core@7.29.0)(@expo/dom-webview@55.0.6)(react-dom@18.3.1(react@18.3.1))(react-native-worklets@0.8.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1)(typescript@5.9.3))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1)
       expo-haptics: 14.1.4(expo@55.0.23(@babel/core@7.29.0)(@expo/dom-webview@55.0.6)(react-dom@18.3.1(react@18.3.1))(react-native-worklets@0.8.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1)(typescript@5.9.3))
       react: 18.3.1
       react-native: 0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1)
@@ -9618,7 +9632,7 @@ snapshots:
       react-native-gesture-handler: 2.31.2(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1)
       react-native-worklets: 0.8.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1)
 
-  '@ledgerhq/lumen-utils-shared@0.1.17(react@18.3.1)':
+  '@ledgerhq/lumen-utils-shared@0.1.22(react@18.3.1)':
     dependencies:
       react: 18.3.1
 
@@ -10330,7 +10344,9 @@ snapshots:
       metro-runtime: 0.84.4
     transitivePeerDependencies:
       - '@babel/core'
+      - bufferutil
       - supports-color
+      - utf-8-validate
 
   '@react-native/normalize-colors@0.74.89': {}
 
@@ -12984,6 +13000,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
       - typescript
+
+  expo-clipboard@57.0.2(expo@55.0.23(@babel/core@7.29.0)(@expo/dom-webview@55.0.6)(react-dom@18.3.1(react@18.3.1))(react-native-worklets@0.8.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1)(typescript@5.9.3))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1):
+    dependencies:
+      expo: 55.0.23(@babel/core@7.29.0)(@expo/dom-webview@55.0.6)(react-dom@18.3.1(react@18.3.1))(react-native-worklets@0.8.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1)(typescript@5.9.3)
+      react: 18.3.1
+      react-native: 0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1)
 
   expo-constants@55.0.16(expo@55.0.23(@babel/core@7.29.0)(@expo/dom-webview@55.0.6)(react-dom@18.3.1(react@18.3.1))(react-native-worklets@0.8.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1))(react@18.3.1)(typescript@5.9.3))(react-native@0.85.3(@babel/core@7.29.0)(@react-native/metro-config@0.85.3(@babel/core@7.29.0))(@types/react@18.3.28)(react@18.3.1)):
     dependencies:
@@ -16908,7 +16930,7 @@ snapshots:
       acorn-import-phases: 1.0.4(acorn@8.16.0)
       browserslist: 4.28.2
       chrome-trace-event: 1.0.4
-      enhanced-resolve: 5.21.3
+      enhanced-resolve: 5.26.0
       es-module-lexer: 2.1.0
       eslint-scope: 5.1.1
       events: 3.3.0
