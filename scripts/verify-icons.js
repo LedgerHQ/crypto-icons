@@ -12,22 +12,29 @@ const DEFAULT_MAX_FILE_SIZE_KB = 50;
 
 // Ledger IDs already removed from the CAL `next` branch (which this script
 // validates against) but still served by the prod CAL. They are skipped by the
-// API validation so they don't block CI until the prod CAL release (targeted
-// 21 Dec), after which they must be removed from assets/_record.json and from
-// this object. Tracking issue: https://github.com/LedgerHQ/crypto-icons/issues/191
+// API validation so they don't block CI, grouped by the date of the prod CAL
+// release that removes them. Once released, remove the IDs from
+// assets/_record.json and from this object.
+// Tracking issue: https://github.com/LedgerHQ/crypto-icons/issues/191
 const TO_BE_REMOVED_WITH_PROD_CAL = {
-  moonbeam: true,
-  "moonbeam/erc20/chainlink_token_0x012414a392f9fa442a3109f1320c439c45518ac3": true,
-  "moonbeam/erc20/frax": true,
-  "moonbeam/erc20/frax_ether": true,
-  "moonbeam/erc20/matic": true,
-  "moonbeam/erc20/usd_coin": true,
-  moonriver: true,
-  "moonriver/erc20/chainlink_token_0x8b12ac23bfe11cab03a634c1f117d64a7f2cfd3e": true,
-  "moonriver/erc20/dai_stablecoin_0x80a16016cc4a2e6a2caca8a4a498b1699ff0f844": true,
-  "moonriver/erc20/frax_0x1a93b23281cc1cde4c4741353f3064709a16197d": true,
-  "moonriver/erc20/frax_share_0x6f1d1ee50846fcbc3de91723e61cb68cfa6d0e98": true,
+  "21-12-2026": {
+    moonbeam: true,
+    "moonbeam/erc20/chainlink_token_0x012414a392f9fa442a3109f1320c439c45518ac3": true,
+    "moonbeam/erc20/frax": true,
+    "moonbeam/erc20/frax_ether": true,
+    "moonbeam/erc20/matic": true,
+    "moonbeam/erc20/usd_coin": true,
+    moonriver: true,
+    "moonriver/erc20/chainlink_token_0x8b12ac23bfe11cab03a634c1f117d64a7f2cfd3e": true,
+    "moonriver/erc20/dai_stablecoin_0x80a16016cc4a2e6a2caca8a4a498b1699ff0f844": true,
+    "moonriver/erc20/frax_0x1a93b23281cc1cde4c4741353f3064709a16197d": true,
+    "moonriver/erc20/frax_share_0x6f1d1ee50846fcbc3de91723e61cb68cfa6d0e98": true,
+  },
 };
+
+const SKIPPED_IDS = new Set(
+  Object.values(TO_BE_REMOVED_WITH_PROD_CAL).flatMap((ids) => Object.keys(ids))
+);
 
 // Colors for console output
 const colors = {
@@ -190,7 +197,7 @@ async function validateAll(
       }
 
       // Validate ID against API (skipped for IDs pending the prod CAL release)
-      if (TO_BE_REMOVED_WITH_PROD_CAL[id]) {
+      if (SKIPPED_IDS.has(id)) {
         results.skippedIds.push({ id, icon });
       } else {
         const apiResult = await validateId(id);
