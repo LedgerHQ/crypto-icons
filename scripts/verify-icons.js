@@ -10,6 +10,25 @@ const CURRENCIES_ENDPOINT = `${API_BASE_URL}/currencies`;
 
 const DEFAULT_MAX_FILE_SIZE_KB = 50;
 
+// Ledger IDs already removed from the CAL `next` branch (which this script
+// validates against) but still served by the prod CAL. They are skipped by the
+// API validation so they don't block CI until the prod CAL release (targeted
+// 21 Dec), after which they must be removed from assets/_record.json and from
+// this object. Tracking issue: https://github.com/LedgerHQ/crypto-icons/issues/191
+const TO_BE_REMOVED_WITH_PROD_CAL = {
+  moonbeam: true,
+  "moonbeam/erc20/chainlink_token_0x012414a392f9fa442a3109f1320c439c45518ac3": true,
+  "moonbeam/erc20/frax": true,
+  "moonbeam/erc20/frax_ether": true,
+  "moonbeam/erc20/matic": true,
+  "moonbeam/erc20/usd_coin": true,
+  moonriver: true,
+  "moonriver/erc20/chainlink_token_0x8b12ac23bfe11cab03a634c1f117d64a7f2cfd3e": true,
+  "moonriver/erc20/dai_stablecoin_0x80a16016cc4a2e6a2caca8a4a498b1699ff0f844": true,
+  "moonriver/erc20/frax_0x1a93b23281cc1cde4c4741353f3064709a16197d": true,
+  "moonriver/erc20/frax_share_0x6f1d1ee50846fcbc3de91723e61cb68cfa6d0e98": true,
+};
+
 // Colors for console output
 const colors = {
   reset: "\x1b[0m",
@@ -142,6 +161,7 @@ async function validateAll(
     invalidIds: [],
     oversizedFiles: [],
     apiErrors: [],
+    skippedIds: [],
     valid: 0,
   };
 
@@ -169,20 +189,24 @@ async function validateAll(
         }
       }
 
-      // Validate ID against API
-      const apiResult = await validateId(id);
-      if (!apiResult.valid) {
-        issues.push("invalid_id");
-        results.invalidIds.push({
-          id,
-          icon,
-          statusCode: apiResult.statusCode,
-          error: apiResult.error,
-        });
-      }
+      // Validate ID against API (skipped for IDs pending the prod CAL release)
+      if (TO_BE_REMOVED_WITH_PROD_CAL[id]) {
+        results.skippedIds.push({ id, icon });
+      } else {
+        const apiResult = await validateId(id);
+        if (!apiResult.valid) {
+          issues.push("invalid_id");
+          results.invalidIds.push({
+            id,
+            icon,
+            statusCode: apiResult.statusCode,
+            error: apiResult.error,
+          });
+        }
 
-      if (apiResult.error && apiResult.statusCode !== 404) {
-        results.apiErrors.push({ id, error: apiResult.error });
+        if (apiResult.error && apiResult.statusCode !== 404) {
+          results.apiErrors.push({ id, error: apiResult.error });
+        }
       }
 
       if (issues.length === 0) {
@@ -243,6 +267,10 @@ async function main() {
       `⚠ API errors: ${results.apiErrors.length}`,
       results.apiErrors.length > 0 ? "yellow" : "green"
     );
+    log(
+      `⚠ Skipped IDs (pending prod CAL release): ${results.skippedIds.length}`,
+      results.skippedIds.length > 0 ? "yellow" : "green"
+    );
 
     // Print details for missing files
     if (results.missingFiles.length > 0) {
@@ -277,6 +305,15 @@ async function main() {
           log(`  Error: ${error}`);
         }
         log("");
+      });
+    }
+
+    // Print IDs skipped because they are pending the prod CAL release
+    if (results.skippedIds.length > 0) {
+      log("\n=== Skipped IDs (TO_BE_REMOVED_WITH_PROD_CAL) ===", "yellow");
+      results.skippedIds.forEach(({ id, icon }) => {
+        log(`  ID: ${id}`);
+        log(`  Icon: ${icon}\n`);
       });
     }
 
