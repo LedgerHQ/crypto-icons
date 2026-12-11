@@ -15,7 +15,8 @@ const DEFAULT_MAX_FILE_SIZE_KB = 50;
 // API validation so they don't block CI, grouped by the date of the prod CAL
 // release that removes them. Once released, remove the IDs from
 // assets/_record.json and from this object.
-// Tracking issue: https://github.com/LedgerHQ/crypto-icons/issues/191
+// The tracking issue is generated automatically from this object by
+// .github/workflows/pending-cal-removals.yml (see issue #191).
 const TO_BE_REMOVED_WITH_PROD_CAL = {
   "21-12-2026": {
     moonbeam: true,
@@ -352,6 +353,7 @@ if (require.main === module) {
 }
 
 module.exports = {
+  TO_BE_REMOVED_WITH_PROD_CAL,
   validateAll,
   validateId,
   iconFileExists,

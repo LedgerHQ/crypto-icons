@@ -1,0 +1,65 @@
+name: Pending prod CAL removals
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "scripts/verify-icons.js"
+      - ".github/scripts/pending-cal-removals.mjs"
+      - ".github/workflows/pending-cal-removals.yml"
+  schedule:
+    - cron: "0 9 * * *" # Every day at 9am UTC, to refresh the prod CAL status
+  workflow_dispatch:
+
+jobs:
+  track-pending-removals:
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Generate report
+        id: report
+        run: node .github/scripts/pending-cal-removals.mjs /tmp/pending-cal-removals.md
+
+      - name: Ensure label exists
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh label create "pending-cal-removal" \
+            --description "Ledger IDs to remove once the prod CAL is released" \
+            --color "fbca04" \
+            --force 2>/dev/null || true
+
+      - name: Create, update or close the tracking issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          COUNT: ${{ steps.report.outputs.count }}
+        run: |
+          ISSUE_NUMBER=$(gh issue list \
+            --label "pending-cal-removal" \
+            --state open \
+            --json number \
+            --jq '.[0].number // empty')
+
+          if [ "$COUNT" = "0" ]; then
+            if [ -n "$ISSUE_NUMBER" ]; then
+              gh issue close "$ISSUE_NUMBER" \
+                --comment "No pending IDs left in \`TO_BE_REMOVED_WITH_PROD_CAL\`, closing."
+            fi
+          elif [ -z "$ISSUE_NUMBER" ]; then
+            gh issue create \
+              --title "Remove ledger IDs once the prod CAL release lands" \
+              --body-file /tmp/pending-cal-removals.md \
+              --label "pending-cal-removal"
+          else
+            gh issue edit "$ISSUE_NUMBER" \
+              --title "Remove ledger IDs once the prod CAL release lands" \
+              --body-file /tmp/pending-cal-removals.md
+          fi
