@@ -518,6 +518,9 @@
   "base/erc20/pancakeswap_token": {
     "icon": "CAKE.png"
   },
+  "base/erc20/paxos_gold_0xe904aea5e1b110c9174728fa2effc8aed19e98ef": {
+    "icon": "PAXG.png"
+  },
   "base/erc20/pendle_0xa99f6e6785da0f5d6fb42495fe424bce029eeb3e": {
     "icon": "PENDLE.png"
   },
@@ -1060,6 +1063,9 @@
   },
   "celo/erc20/tether_usd_0x48065fbbe25f71c9282ddf5e1cd6d6a887483d5e": {
     "icon": "USDT.png"
+  },
+  "celo/erc20/uniswap_0xd7493e84a060292cdca6b67619402f7702336bf4": {
+    "icon": "UNI.png"
   },
   "celo/erc20/usdc_0xceba9300f2b948710d2653dd7b07f33a8b32118c": {
     "icon": "USDC.png"
@@ -2164,6 +2170,9 @@
   },
   "monad/erc20/usdc_0x754704bc059f8c67012fed69bc8a327a5aafb603": {
     "icon": "USDC.png"
+  },
+  "monad/erc20/usde_0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34": {
+    "icon": "USDE.png"
   },
   "monad/erc20/usdt0_0xe7cd86e13ac4309349f30b3435a9d337750fc82d": {
     "icon": "USDT0.png"
@@ -3412,6 +3421,9 @@
   },
   "unichain/erc20/kraken_wrapped_bitcoin_0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98": {
     "icon": "KBTC.png"
+  },
+  "unichain/erc20/rlusd_0x8d58c0c60b8d6b88fa98b291a646db34d0f98258": {
+    "icon": "RLUSD.png"
   },
   "unichain/erc20/rocket_pool_eth_0x94cac393f3444cef63a651ffc18497e7e8bd036a": {
     "icon": "RETH.png"
