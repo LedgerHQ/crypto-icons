@@ -29,21 +29,11 @@ npm install @ledgerhq/lumen-ui-rnative                              # React Nati
 
 ### 1 — Tailwind (React web only)
 
-Add the Lumen preset to your `tailwind.config`:
-
-```ts
-import { ledgerLivePreset } from '@ledgerhq/lumen-design-core';
-
-export default {
-  content: ['./src/**/*.{ts,tsx}'],
-  presets: [ledgerLivePreset],
-};
-```
-
-Then register Lumen's compiled components as a Tailwind source in your CSS, after the Tailwind import. Also add an `@config` directive pointing to the configuration file above, using a path relative to your stylesheet (for example, `@config '../tailwind.config.ts';` for `src/styles.css` and a root-level `tailwind.config.ts`). Tailwind 4 does not automatically discover JavaScript/TypeScript configuration files:
+Import Lumen's Tailwind theme and compiled components in your main stylesheet:
 
 ```css
 @import 'tailwindcss';
+@import '@ledgerhq/lumen-design-core/themes/tailwind/ledger-live.css';
 @import '@ledgerhq/lumen-ui-react/tailwind.css';
 ```
 
