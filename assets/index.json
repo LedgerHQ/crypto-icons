@@ -2198,39 +2198,6 @@
   "monero": {
     "icon": "XMR.png"
   },
-  "moonbeam": {
-    "icon": "GLMR.png"
-  },
-  "moonbeam/erc20/chainlink_token_0x012414a392f9fa442a3109f1320c439c45518ac3": {
-    "icon": "LINK.png"
-  },
-  "moonbeam/erc20/frax": {
-    "icon": "FRAX.png"
-  },
-  "moonbeam/erc20/frax_ether": {
-    "icon": "FRXETH.png"
-  },
-  "moonbeam/erc20/matic": {
-    "icon": "MATIC.png"
-  },
-  "moonbeam/erc20/usd_coin": {
-    "icon": "USDC.png"
-  },
-  "moonriver": {
-    "icon": "MOVR.png"
-  },
-  "moonriver/erc20/chainlink_token_0x8b12ac23bfe11cab03a634c1f117d64a7f2cfd3e": {
-    "icon": "LINK.png"
-  },
-  "moonriver/erc20/dai_stablecoin_0x80a16016cc4a2e6a2caca8a4a498b1699ff0f844": {
-    "icon": "DAI.png"
-  },
-  "moonriver/erc20/frax_0x1a93b23281cc1cde4c4741353f3064709a16197d": {
-    "icon": "FRAX.png"
-  },
-  "moonriver/erc20/frax_share_0x6f1d1ee50846fcbc3de91723e61cb68cfa6d0e98": {
-    "icon": "FXS.png"
-  },
   "nano": {
     "icon": "NANO.png"
   },

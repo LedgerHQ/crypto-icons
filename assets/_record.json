@@ -494,7 +494,6 @@
       "linea/erc20/dai_stablecoin",
       "zksync/erc20/zksync_erc20_bridged_dai_zksync",
       "astar/erc20/dai_stablecoin",
-      "moonriver/erc20/dai_stablecoin_0x80a16016cc4a2e6a2caca8a4a498b1699ff0f844",
       "polygon_zk_evm/erc20/dai_stablecoin"
     ]
   },
@@ -682,11 +681,9 @@
       "bsc/bep20/frax",
       "ethereum/erc20/frax",
       "fantom/erc20/frax",
-      "moonbeam/erc20/frax",
       "optimism/erc20/frax",
       "polygon/erc20/frax",
-      "polygon_zk_evm/erc20/frax",
-      "moonriver/erc20/frax_0x1a93b23281cc1cde4c4741353f3064709a16197d"
+      "polygon_zk_evm/erc20/frax"
     ]
   },
   "FRXETH": {
@@ -695,7 +692,6 @@
       "bsc/bep20/frax_ether",
       "ethereum/erc20/frax_ether",
       "fantom/erc20/frax_ether",
-      "moonbeam/erc20/frax_ether",
       "optimism/erc20/frax_ether",
       "polygon/erc20/frax_ether",
       "polygon_zk_evm/erc20/frax_ether"
@@ -727,7 +723,6 @@
       "ethereum/erc20/frax_share",
       "fantom/erc20/frax_share",
       "linea/erc20/frax_share",
-      "moonriver/erc20/frax_share_0x6f1d1ee50846fcbc3de91723e61cb68cfa6d0e98",
       "polygon/erc20/frax_share",
       "polygon_zk_evm/erc20/frax_share"
     ]
@@ -754,7 +749,7 @@
     "ids": ["ethereum/erc20/golem_network_token"]
   },
   "GLMR": {
-    "ids": ["bsc/bep20/moonbeam", "moonbeam"]
+    "ids": ["bsc/bep20/moonbeam"]
   },
   "GMT": {
     "ids": [
@@ -1045,9 +1040,7 @@
       "rsk/erc20/chainlink_token_0x938d84942f5d924070a6bb82f8e56a5e2b3098a4",
       "scroll/erc20/chainlink_token_0x548c6944cba02b9d1c0570102c89de64d258d3ac",
       "zksync/erc20/chainlink_token_0x52869bae3e091e36b0915941577f2d47d8d8b534",
-      "moonbeam/erc20/chainlink_token_0x012414a392f9fa442a3109f1320c439c45518ac3",
       "astar/erc20/chainlink_token_0x31efb841d5e0b4082f7e1267dab8de1b853f2a9d",
-      "moonriver/erc20/chainlink_token_0x8b12ac23bfe11cab03a634c1f117d64a7f2cfd3e",
       "telos_evm/erc20/chainlink_token",
       "energi/erc20/chainlink_0x68ca48ca2626c415a89756471d4ade2cc9034008",
       "polygon_zk_evm/erc20/chainlink_token",
@@ -1130,7 +1123,6 @@
       "bsc/bep20/matic_token",
       "ethereum/erc20/matic",
       "ethereum/erc20/polygon_ecosystem_token",
-      "moonbeam/erc20/matic",
       "polygon",
       "polygon/erc20/matic_token",
       "polygon_zk_evm"
@@ -1204,9 +1196,6 @@
       "ethereum/erc20/morpho_token_0x58d97b57bb95320f9a05dc918aef65434969c2b2",
       "katana/erc20/morpho_token_0x1e5efca3d0db2c6d5c67a4491845c43253eb9e4e"
     ]
-  },
-  "MOVR": {
-    "ids": ["moonriver"]
   },
   "MR_LIGHTSPEED": {
     "ids": [
@@ -2082,7 +2071,6 @@
       "celo/erc20/usdc_0xceba9300f2b948710d2653dd7b07f33a8b32118c",
       "scroll/erc20/usd_coin",
       "zksync/erc20/usdc",
-      "moonbeam/erc20/usd_coin",
       "astar/erc20/usd_coin",
       "telos_evm/erc20/usd_coin",
       "neon_evm/erc20/usd_coin",
