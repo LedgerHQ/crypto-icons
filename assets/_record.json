@@ -1320,7 +1320,10 @@
     "ids": ["ethereum/erc20/paxos_standard__pax_", "linea/erc20/pax_dollar"]
   },
   "PAXG": {
-    "ids": ["ethereum/erc20/paxos_gold"]
+    "ids": [
+      "ethereum/erc20/paxos_gold",
+      "base/erc20/paxos_gold_0xe904aea5e1b110c9174728fa2effc8aed19e98ef"
+    ]
   },
   "PBTC": {
     "ids": [
@@ -1468,7 +1471,8 @@
   "RLUSD": {
     "ids": [
       "ethereum/erc20/rlusd_0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
-      "ripple/iou/524c555344000000000000000000000000000000:rmxckbedwqr76quhesumdegf4b9xj8m5de"
+      "ripple/iou/524c555344000000000000000000000000000000:rmxckbedwqr76quhesumdegf4b9xj8m5de",
+      "unichain/erc20/rlusd_0x8d58c0c60b8d6b88fa98b291a646db34d0f98258"
     ]
   },
   "ROO": {
@@ -2011,7 +2015,8 @@
       "optimism/erc20/uniswap",
       "linea/erc20/uniswap",
       "energi/erc20/uniswap_0x665b3a802979ec24e076c80025bff33c18eb6007",
-      "unichain/erc20/uniswap_0x8f187aa05619a017077f5308904739877ce9ea21"
+      "unichain/erc20/uniswap_0x8f187aa05619a017077f5308904739877ce9ea21",
+      "celo/erc20/uniswap_0xd7493e84a060292cdca6b67619402f7702336bf4"
     ]
   },
   "UNICHAIN": {
@@ -2139,7 +2144,8 @@
       "zksync/erc20/usde_0x39fe7a0dacce31bd90418e3e659fb0b5f0b3db0d",
       "berachain/erc20/usde",
       "hyperevm/erc20/usdeoft_0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
-      "robinhood/erc20/usde_0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
+      "robinhood/erc20/usde_0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
+      "monad/erc20/usde_0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
     ]
   },
   "USDF": {
