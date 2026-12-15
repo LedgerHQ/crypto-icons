@@ -9,4 +9,3 @@ export const ledgerLiveCoreTokens = {
 } as const;
 
 export const ledgerLiveThemes = {};
-export const ledgerLivePreset = {};
