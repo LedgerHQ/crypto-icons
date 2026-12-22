@@ -49,10 +49,10 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.39.0",
-    "@ledgerhq/lumen-design-core": "^0.1.40",
+    "@ledgerhq/lumen-design-core": "^0.1.41",
     "@ledgerhq/lumen-lint-plugin": "0.1.9",
-    "@ledgerhq/lumen-ui-react": "^0.1.81",
-    "@ledgerhq/lumen-ui-rnative": "^0.1.82",
+    "@ledgerhq/lumen-ui-react": "^0.1.82",
+    "@ledgerhq/lumen-ui-rnative": "^0.1.83",
     "@ledgerhq/wallet-api-client": "^1.5.9",
     "@storybook/addon-controls": "8.2.6",
     "@storybook/addon-essentials": "8.2.6",
@@ -107,7 +107,7 @@
     "@ledgerhq/lumen-ui-rnative": ">=0.1.61",
     "react": ">=18",
     "react-dom": ">=18",
-    "react-native": ">=0.70"
+    "react-native": ">=0.86 <0.87"
   },
   "peerDependenciesMeta": {
     "@ledgerhq/lumen-design-core": {
