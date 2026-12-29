@@ -24,11 +24,11 @@ jobs:
       run:
         working-directory: ./lib/
     steps:
-      - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: pnpm/action-setup@fc06bc1257f339d1d5d8b3a19a8cae5388b55320 # v5.0.0
         with:
           version: 9.6.0
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 22
           registry-url: https://registry.npmjs.org/
@@ -41,19 +41,19 @@ jobs:
 
       - name: Attest for npmjs.com
         id: attest
-        uses: LedgerHQ/actions-security/actions/attest-for-npmsjs-com@actions/attest-for-npmsjs-com-0.1.2
+        uses: LedgerHQ/actions-security/actions/attest-for-npmsjs-com@c92cff0840fbb28663c0061698e5e8ac5228dcce # actions/attest-for-npmsjs-com-0.1.2
         with:
           subject-path: lib
           package-manager: npm
 
       - name: Sign tarball
-        uses: LedgerHQ/actions-security/actions/sign-blob@actions/sign-blob-1
+        uses: LedgerHQ/actions-security/actions/sign-blob@02b972cc132bd0f9d2a5ebca684bed5e68f0568f # actions/sign-blob-1.0.8
         with:
           path: ${{ steps.attest.outputs.tarball-path }}
 
       - name: Login to JFrog Ledger
         id: jfrog-login
-        uses: LedgerHQ/actions-security/actions/jfrog-login@5e1e158bc84b65cd0cb3b5b28733c3066ea93ed8 # actions/jfrog-login-1.4.1
+        uses: LedgerHQ/actions-security/actions/jfrog-login@b9e0f8af18a3db56e133a46ccf83499c8279508e # actions/jfrog-login-1.4.2
 
       - name: Setup npm config for JFrog
         env:
