@@ -1,0 +1,15 @@
+{
+  $schema: "https://docs.renovatebot.com/renovate-schema.json",
+  extends: [
+    "github>LedgerHQ/renovate-config//base.json5",
+    "github>LedgerHQ/renovate-config//infra/gha.json5",
+    "github>LedgerHQ/renovate-config//languages/js.json5",
+  ],
+  packageRules: [
+    {
+      description: "Lumen is upgraded by the Koda lumen-upgrade plan, which also runs its migrations",
+      matchPackageNames: ["@ledgerhq/lumen-*"],
+      enabled: false,
+    },
+  ],
+}
